@@ -5,8 +5,8 @@ export default function App() {
     <View>
       <View>
         <Text>MI PERFIL</Text>
-        <Text>Nombre: Ana Pérez</Text>
-        <Text>Curso: Segundo BGU</Text>
+        <Text>Nombre: Sebastian Carabajo</Text>
+        <Text>Curso: Segundo BGU E1</Text>
         <Text>Especialidad: Desarrollo de Software</Text>
       </View>
     </View>
